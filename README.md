@@ -2,12 +2,12 @@
 
 <div align="center">
   <!-- Animated Typing Header -->
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=81C784&background=12121200&center=true&vCenter=true&width=650&lines=MLOps+%26+DevOps+Engineer;Data+Scientist;AI%2FML+Agri-Tech+Enthusiast;Forward+Deployed+Engineer" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=4CAF50&background=12121200&center=true&vCenter=true&width=650&lines=MLOps+%26+DevOps+Engineer;Data+Scientist;Forward+Deployed+Engineer;AI%2FML+Systems+Builder" alt="Typing SVG" />
 
-  <h3>🌱 Cultivating Intelligent Operations: Bridging Agriculture & AI with Cloud & Data 🚜</h3>
+  <h3>💻 Engineering Scalable AI Systems: Bridging MLOps, DevOps, and Data Science ⚙️</h3>
   
   <p align="center">
-    <strong>MLOps & DevOps Engineer | Data Scientist | AI/ML | Forward Deployed Engineer (FDE) Enthusiast</strong>
+    <strong>MLOps & DevOps Engineer | Data Scientist | AI/ML Systems Specialist | FDE Enthusiast</strong>
   </p>
 
   <p align="center">
@@ -28,15 +28,16 @@
 
 ---
 
-### 🌾 The Agri-Tech + AI Vision
+### 🚀 Technical Vision
 
-> *"How do we feed a growing planet while optimizing our resources? By making agricultural operations predictable, scalable, and data-driven."*
+> *"Automating the bridge between experimental machine learning and production-grade reliability."*
 
-I specialize in deploying machine learning models directly into production workflows and building robust CI/CD pipelines to ensure continuous delivery. Whether it's forecasting crop prices using real-time API integrations or configuring GitOps for farm management apps, my focus is on **bringing MLOps and DevOps to the soil**.
+I focus on building automated pipelines (CI/CD) and scalable cloud infrastructure to deploy, monitor, and scale machine learning models. By combining data engineering, software development, and infrastructure automation, I aim to design highly available systems that convert raw data into real-time production insights.
 
-🎯 **Targeting Roles at Pioneering Agri-Tech Innovators**: 
-* **DeHaat** • **CropIn** • **Ninjacart** • **Fasal**
-* **Desired Roles**: MLOps Engineer | DevOps Engineer | Data Scientist | Forward Deployed Engineer (FDE)
+🎯 **Primary Areas of Interest**:
+* **MLOps**: Automated model training, registry, deployment, and monitoring (GitOps/ArgoCD).
+* **DevOps**: Infrastructure as Code (Terraform), Container Orchestration (Kubernetes/Docker), and CI/CD (Jenkins).
+* **Data Science & Engineering**: Big Data processing (PySpark), statistical modeling, and API integrations.
 
 ---
 
@@ -104,22 +105,22 @@ I specialize in deploying machine learning models directly into production workf
 
 ### 🚀 Featured Projects
 
-#### 1. 🌾 Crop & Market Price Tracker
-> *A real-time price monitoring system to help farmers get the best value for their crops.*
+#### 1. 📈 Real-Time Price & Market Tracker
+> *A web-based data pipeline tracking and analyzing dynamic market indices.*
 - **Tech Stack**: eNAM API + Flask + SQL
-- **Core Value**: Integrates with the electronic National Agriculture Market (eNAM) to fetch real-time crop pricing, helping analyze trends and demand fluctuations to optimize pricing strategies.
+- **Technical Implementation**: Built a data ingestion service integrating external APIs to track market price fluctuations in real-time, displaying structural analytical trends via Flask and SQL-based query optimization.
 
 #### 2. 🌍 World Development ML Model
 > *High-accuracy global socio-economic development predictor.*
 - **Model & Performance**: Random Forest Regressor yielding **$R^2 = 0.975$**.
 - **Tech Stack**: Python, Scikit-learn, Pandas.
 
-#### 3. ♾️ CI/CD GitOps Pipeline
+#### 3. ♾️ GitOps CI/CD Deployment Pipeline
 > *Fully automated infrastructure and application deployment pipeline.*
 - **Tech Stack**: Jenkins + Docker + ArgoCD + Kubernetes
-- **Core Value**: Implemented continuous integration via Jenkins and declarative GitOps continuous delivery using ArgoCD for automated, zero-downtime rolling updates.
+- **Technical Implementation**: Engineered continuous integration via Jenkins and declarative GitOps continuous delivery using ArgoCD for automated, zero-downtime rolling updates on a Kubernetes cluster.
 
-#### 4. 🚗 eBay Used Car Sales Analysis
+#### 4. 🚗 Used Car Sales Data Analysis
 > *End-to-end data analysis and statistical evaluation of eBay used car listings.*
 - **Tech Stack**: Pandas, Seaborn, Matplotlib, Scikit-learn.
 
